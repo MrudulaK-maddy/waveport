@@ -1,0 +1,15 @@
+{
+  "name": "waveport",
+  "version": "1.0.0",
+  "description": "WavePort - Smart Fisheries Platform (MERN Stack)",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "start-backend": "npm run dev --prefix backend",
+    "start-frontend": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run start-backend\" \"npm run start-frontend\"",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
